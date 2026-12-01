@@ -2,6 +2,11 @@
 
 MINDROID is an AI assistant that lives **on your phone**. It works without internet. Your chats, voice and screen never leave the phone.
 
+## 0. Install
+1. On your phone, open the project's GitHub **Releases** page and download the latest MINDROID APK.
+2. Tap the file, then **Install**. If asked, allow your browser to install apps.
+3. **Android 13 and newer:** go to **Settings → Apps → MINDROID → ⋮ → Allow restricted settings**. Without this, Android won't let you switch on screen reading (needed for sections 5 to 7).
+
 ## 1. Get started
 1. Open **Models** and download **Qwen3.5 0.8B** (about 0.5 GB, once, on Wi-Fi). If your phone has 6 GB of memory or more, **Qwen3.5 2B** is smarter.
 2. Optional: download a **voice** model (English US, English India or Hindi, about 40 MB) to talk to MINDROID.

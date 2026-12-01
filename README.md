@@ -23,6 +23,14 @@ This is enforced by a test that fails the build if networking code appears outsi
 
 See [docs/SECURITY.md](docs/SECURITY.md).
 
+## Install on your phone
+1. On your phone, open this repository's **Releases** page and download the latest `MINDROID-AI-<version>.apk`.
+2. Open the downloaded file and tap **Install**. If Android asks, allow your browser or file manager to install apps.
+3. **Android 13 and newer:** apps installed outside an app store can't use accessibility features until you allow it. Before switching on screen reading, go to **Settings → Apps → MINDROID → ⋮ (top-right menu) → Allow restricted settings**.
+4. Open MINDROID, go to **Models** and download a model. Then see the [user guide](docs/USER_GUIDE.md).
+
+Only install APKs from this repository's Releases page. Every release is signed with the same key, so updates install over the previous version and keep your data.
+
 ## Requirements
 - Android 9 (API 28) or newer, 64-bit ARM (`arm64-v8a`).
 - At least 4 GB RAM for Qwen3.5 0.8B; 6 GB or more for 2B.
