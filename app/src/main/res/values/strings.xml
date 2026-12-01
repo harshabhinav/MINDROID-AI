@@ -1,0 +1,407 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MINDROID AI</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_activity">Activity</string>
+    <string name="nav_models">Models</string>
+    <string name="nav_settings">Settings</string>
+    <string name="cd_back">Back</string>
+
+    <!-- Home -->
+    <string name="greeting_morning">Good morning</string>
+    <string name="greeting_afternoon">Good afternoon</string>
+    <string name="greeting_evening">Good evening</string>
+    <string name="greeting_night">Still up?</string>
+    <string name="home_prompt_title">How can I help you?</string>
+    <string name="home_input_placeholder">Ask MINDROID anything…</string>
+    <string name="home_open_settings">Open settings</string>
+    <string name="home_open_models">Open models</string>
+    <string name="cd_microphone">Speak a command</string>
+    <string name="cd_send">Send</string>
+    <string name="home_quick_actions">Quick actions</string>
+
+    <!-- Assistant state under the orb -->
+    <string name="state_idle">Standing by</string>
+    <string name="state_listening">Listening</string>
+    <string name="state_thinking">Thinking</string>
+    <string name="state_observing">Reading your screen</string>
+    <string name="state_executing">Working on it</string>
+    <string name="state_completed">Done</string>
+    <string name="state_error">Needs setup</string>
+    <string name="voice_ready">Tap the orb to speak</string>
+    <string name="voice_not_installed">Offline voice not installed</string>
+
+    <!-- Local AI status -->
+    <string name="ai_status_no_model">No model</string>
+    <string name="ai_status_no_model_long">No language model installed</string>
+    <string name="ai_status_loading">Loading %1$s</string>
+    <string name="ai_status_ready">%1$s</string>
+    <string name="ai_status_failed">AI engine error</string>
+
+    <!-- Quick actions -->
+    <string name="qa_open_app">Open an app</string>
+    <string name="qa_open_app_hint">Launch anything installed</string>
+    <string name="qa_understand_screen">Understand my screen</string>
+    <string name="qa_understand_screen_hint">Describe what\'s visible</string>
+    <string name="qa_find">Find something</string>
+    <string name="qa_find_hint">Files, apps and settings</string>
+    <string name="qa_execute">Execute a task</string>
+    <string name="qa_execute_hint">Multi-step, with your approval</string>
+    <string name="template_open_app">"Open "</string>
+    <string name="template_understand_screen">What\'s on my screen?</string>
+    <string name="template_find">"Find "</string>
+
+    <!-- Suggestions -->
+    <string name="suggestion_open_youtube">Open YouTube</string>
+    <string name="suggestion_whats_on_screen">What\'s on my screen?</string>
+    <string name="suggestion_latest_download">Find my latest downloaded document</string>
+    <string name="suggestion_youtube_cpp">Search YouTube for C++ tutorials</string>
+    <string name="suggestion_chrome_ml">Search Chrome for machine learning courses</string>
+    <string name="suggestion_open_instagram">Open Instagram</string>
+    <string name="suggestion_alarm">Set an alarm for 7 AM</string>
+    <string name="suggestion_open_calendar">Open my calendar</string>
+    <string name="suggestion_read_screen">Read my screen aloud</string>
+    <string name="suggestion_open_camera">Open the camera</string>
+
+    <!-- Notices -->
+    <string name="notice_model_title">No language model installed</string>
+    <string name="notice_model_body">MINDROID thinks entirely on this phone, so it needs a local model before it can answer or plan tasks.</string>
+    <string name="notice_voice_title">Offline voice isn\'t installed</string>
+    <string name="notice_voice_body">Voice commands are recognised on this phone. They\'ll work once a speech model is installed.</string>
+    <string name="notice_view_models">View models</string>
+    <string name="notice_dismiss">Dismiss</string>
+
+    <!-- Assistant controls (long-press the orb) -->
+    <string name="controls_title">Assistant controls</string>
+    <string name="controls_subtitle">What MINDROID can do on this phone right now.</string>
+    <string name="controls_local_ai">Local AI</string>
+    <string name="controls_voice">Offline voice</string>
+    <string name="controls_screen">Screen understanding</string>
+    <string name="controls_floating">Floating assistant</string>
+    <string name="controls_not_installed">Not installed</string>
+    <string name="controls_not_available">Not available yet</string>
+
+    <!-- Activity -->
+    <string name="activity_title">Activity</string>
+    <string name="activity_subtitle">A transparent record of everything MINDROID does on your phone.</string>
+    <string name="activity_empty_title">Nothing yet</string>
+    <string name="activity_empty_body">Commands, screen actions and tasks MINDROID carries out appear here, with every step and its result.</string>
+
+    <!-- Models -->
+    <string name="models_title">Models</string>
+    <string name="models_subtitle">Language and vision models that run entirely on this phone.</string>
+    <string name="models_this_device">This device</string>
+    <string name="models_memory">Memory</string>
+    <string name="models_memory_available">%1$s available</string>
+    <string name="models_storage">Free storage</string>
+    <string name="models_storage_total">of %1$s</string>
+    <string name="models_processor">Processor</string>
+    <string name="models_system">System</string>
+    <string name="models_android">Android %1$s</string>
+    <string name="models_api">API level %1$d</string>
+    <string name="models_capability">AI capability</string>
+    <string name="models_reading_device">Reading device…</string>
+    <string name="unit_gb">%1$.1f GB</string>
+    <string name="tier_unsupported">Not supported</string>
+    <string name="tier_lightweight">Lightweight</string>
+    <string name="tier_standard">Standard</string>
+    <string name="tier_performance">Performance</string>
+    <string name="tier_flagship">Flagship</string>
+    <string name="tier_unsupported_body">This phone lacks the memory or 64-bit processor a local language model needs. Other features will still work.</string>
+    <string name="tier_lightweight_body">Compact models up to about 1B parameters. Vision loads only when needed.</string>
+    <string name="tier_standard_body">Models up to about 2B parameters, one model in memory at a time. Vision loads only when needed.</string>
+    <string name="tier_performance_body">Models up to about 2B parameters with vision kept ready.</string>
+    <string name="tier_flagship_body">Models up to about 4B parameters with vision kept ready.</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_subtitle">Privacy, preferences and what this build can access.</string>
+    <string name="settings_about">About</string>
+    <string name="settings_version">Version</string>
+    <string name="settings_network">Network access</string>
+    <string name="settings_network_none">None. This build has no internet permission.</string>
+    <string name="settings_network_declared">Used only to download models you choose</string>
+    <string name="settings_developer">Developer</string>
+    <string name="settings_orb_lab">Orb state lab</string>
+    <string name="settings_orb_lab_body">Preview every assistant state of the orb</string>
+    <string name="settings_unknown">Unavailable</string>
+    <string name="settings_appearance">Appearance</string>
+    <string name="settings_theme">Theme</string>
+    <string name="settings_theme_system">System</string>
+    <string name="settings_theme_dark">Dark</string>
+    <string name="settings_theme_light">Light</string>
+    <string name="settings_motion">Motion</string>
+    <string name="settings_reduce_motion">Reduce motion</string>
+    <string name="settings_reduce_motion_body">A calmer orb and no entrance animations. Android\'s Remove animations setting also applies.</string>
+    <string name="settings_privacy">Privacy</string>
+    <string name="settings_save_history">Save conversation history</string>
+    <string name="settings_save_history_body">When off, new conversations are deleted as soon as you close them.</string>
+    <string name="settings_privacy_dashboard_body">Storage, network use and permissions</string>
+    <string name="settings_assistant">Assistant</string>
+    <string name="settings_models">AI models</string>
+    <string name="settings_voice">Voice</string>
+    <string name="settings_fonts">Typefaces</string>
+    <string name="settings_fonts_body">Sora and Manrope, SIL Open Font License 1.1</string>
+    <string name="settings_engines">Open-source engines</string>
+    <string name="settings_engines_body">llama.cpp (MIT) for language, Vosk (Apache 2.0) for speech. Licence texts are included in the app.</string>
+
+    <!-- Shared actions -->
+    <string name="action_delete">Delete</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_copy">Copy</string>
+    <string name="action_regenerate">Regenerate</string>
+    <string name="action_try_again">Try again</string>
+    <string name="action_stop">Stop</string>
+
+    <!-- Conversation -->
+    <string name="conversation_placeholder">Message MINDROID…</string>
+    <string name="conversation_generating">Generating a reply…</string>
+    <string name="conversation_stopped">Stopped</string>
+    <string name="conversation_failed_title">Couldn\'t finish the reply</string>
+    <string name="conversation_failed_body">The on-device model stopped unexpectedly. Try again, or choose a smaller model.</string>
+    <string name="conversation_delete_title">Delete conversation</string>
+    <string name="conversation_delete_body">This conversation will be removed from this phone. This can\'t be undone.</string>
+
+    <!-- History -->
+    <string name="home_recent">Recent</string>
+    <string name="home_see_all">See all</string>
+    <string name="history_title">Conversations</string>
+    <string name="history_delete_all">Delete all conversations</string>
+    <string name="history_delete_all_body">Every saved conversation will be removed from this phone. This can\'t be undone.</string>
+    <string name="history_empty_title">No conversations yet</string>
+    <string name="history_empty_body">Conversations with MINDROID are kept here, on this phone only. Turn off history in Settings to keep none.</string>
+
+    <!-- Privacy dashboard -->
+    <string name="privacy_title">Privacy dashboard</string>
+    <string name="privacy_subtitle">What MINDROID keeps, uses and can access on this phone. Every figure is measured live.</string>
+    <string name="privacy_offline_title">Offline by design</string>
+    <string name="privacy_internet_none">Not requested. This build cannot use the internet.</string>
+    <string name="privacy_internet_models_only">Requested, used only to download models you choose.</string>
+    <string name="privacy_traffic">Network traffic since restart</string>
+    <string name="privacy_processing">AI processing</string>
+    <string name="privacy_storage">Storage</string>
+    <string name="privacy_storage_conversations">Conversations</string>
+    <string name="privacy_storage_models">Models</string>
+    <string name="privacy_storage_cache">Cache</string>
+    <string name="privacy_storage_total">All app data</string>
+    <string name="privacy_permissions">Permissions</string>
+    <string name="privacy_permission_microphone">Microphone</string>
+    <string name="privacy_permission_overlay">Display over other apps</string>
+    <string name="privacy_permission_internet">Internet</string>
+    <string name="privacy_not_requested">Not requested</string>
+    <string name="privacy_granted">Allowed</string>
+    <string name="privacy_not_granted">Not allowed</string>
+    <string name="privacy_manage_permissions">Manage in Android settings</string>
+    <string name="privacy_controls">Controls</string>
+    <string name="privacy_clear_all">Clear all local data</string>
+    <string name="privacy_clear_all_body">Deletes all conversations, resets settings and empties the cache. Downloaded models are kept.</string>
+    <string name="privacy_clear_confirm">Clear data</string>
+    <plurals name="privacy_conversations">
+        <item quantity="one">%1$s in %2$d conversation</item>
+        <item quantity="other">%1$s in %2$d conversations</item>
+    </plurals>
+
+    <!-- Model catalogue -->
+    <string name="models_catalog">Language models</string>
+    <string name="models_catalog_note">Fit is judged from this phone\'s memory. Each download is checked against a pinned SHA-256 before use, and the model then runs offline on this phone\'s processor.</string>
+    <string name="models_publisher_license">%1$s, %2$s licence</string>
+    <string name="models_size">%1$s, plus %2$s for reading the screen</string>
+    <string name="models_size_approx">About %1$s, plus about %2$s for reading the screen</string>
+    <string name="models_fit_recommended">Best fit</string>
+    <string name="models_fit_supported">Fits</string>
+    <string name="models_fit_too_large">Too large</string>
+    <string name="capability_text">Text</string>
+    <string name="capability_vision">Vision</string>
+    <string name="capability_audio">Audio</string>
+
+    <!-- Orb lab (debug builds only) -->
+    <string name="orb_lab_title">Orb state lab</string>
+    <string name="orb_lab_renderer_shader">AGSL shader renderer</string>
+    <string name="orb_lab_renderer_canvas">Canvas renderer</string>
+    <string name="orb_lab_clock_fps">%1$d fps clock</string>
+    <string name="orb_lab_state">State</string>
+    <string name="orb_lab_input_level">Input level</string>
+    <string name="orb_lab_progress">Task progress</string>
+    <string name="orb_lab_indeterminate">Indeterminate progress</string>
+    <string name="orb_lab_force_canvas">Force Canvas renderer</string>
+    <string name="orb_lab_reduced_motion">Preview reduced motion</string>
+
+    <!-- Phase 3: offline voice -->
+    <string name="voice_listening_hint">Listening…</string>
+    <string name="notice_mic_denied_title">Microphone access is off</string>
+    <string name="notice_mic_denied_body">MINDROID needs the microphone to hear voice commands. Audio is processed on this phone and never stored.</string>
+    <string name="notice_mic_busy_title">Microphone is busy</string>
+    <string name="notice_mic_busy_body">Another app is using the microphone. Close it and try again.</string>
+    <string name="notice_get_voice">Get offline voice</string>
+    <string name="notice_open_settings">Open settings</string>
+    <string name="models_voice">Offline voice</string>
+    <string name="models_voice_note">Speech is recognised entirely on this phone. Models are downloaded once from alphacephei.com and checked against a pinned SHA-256 checksum before use.</string>
+    <string name="voice_model_meta">%1$s · %2$s</string>
+    <string name="voice_model_download">Download</string>
+    <string name="voice_model_downloading">%1$s of %2$s</string>
+    <string name="voice_model_verifying">Verifying checksum…</string>
+    <string name="voice_model_installing">Installing…</string>
+    <string name="voice_model_installed">Installed</string>
+    <string name="voice_model_in_use">In use</string>
+    <string name="voice_model_use">Use</string>
+    <string name="download_failed_network">Download interrupted. Check your connection and try again. It resumes where it stopped.</string>
+    <string name="download_failed_checksum">The file didn\'t match its checksum, so it was discarded. Try again.</string>
+    <string name="download_failed_storage">Not enough free storage to install this model.</string>
+    <string name="settings_voice_none">No speech model installed</string>
+    <string name="settings_speak_replies">Speak replies</string>
+    <string name="settings_speak_replies_body">Read answers aloud with the phone\'s built-in speech engine, preferring voices that work offline.</string>
+    <string name="voice_failed_title">Offline voice couldn\'t start</string>
+    <string name="voice_failed_body">The speech model couldn\'t be loaded. Delete it and download it again from Models.</string>
+    <string name="voice_problem_denied">Microphone access is off. Tap here to open settings and allow it.</string>
+    <string name="voice_problem_nothing_heard">Didn\'t catch that. Tap the mic and try again.</string>
+
+    <!-- Phase 4: on-device language model -->
+    <string name="models_download_size">Download · %1$s</string>
+    <string name="models_needs_more_memory">Needs a phone with more memory</string>
+    <string name="models_not_available">Not available to download yet</string>
+    <string name="conversation_memory_title">Not enough free memory</string>
+    <string name="conversation_memory_body">Close some apps and try again, or switch to a smaller model on the Models screen.</string>
+    <string name="conversation_load_failed_title">The model couldn\'t be loaded</string>
+    <string name="conversation_load_failed_body">The file may be damaged, or this phone\'s processor isn\'t supported. Delete it and download it again on the Models screen.</string>
+
+    <!-- Phase 5: screen understanding -->
+    <string name="screen_title">Screen question</string>
+    <string name="screen_title_app">About %1$s</string>
+    <string name="screen_question">What\'s on my screen?</string>
+    <string name="screen_banner">Looking at your screen</string>
+    <string name="screen_banner_app">Looking at your screen in %1$s</string>
+    <string name="screen_banner_with_image">Text, controls and a screenshot, kept in memory only.</string>
+    <string name="screen_banner_text_only">Text and controls only. Add screen reading to your model on the Models screen to include a screenshot.</string>
+    <string name="screen_banner_secure">This app blocks screenshots, so only its text and controls were read.</string>
+    <string name="screen_banner_old_android">Screenshots need Android 11, so only text and controls were read.</string>
+    <string name="screen_setting_on">On · press the accessibility button in any app</string>
+    <string name="screen_setting_off">Off · tap to set up</string>
+    <string name="screen_setup_title">Let MINDROID read your screen?</string>
+    <string name="screen_setup_body">When you press Android\'s accessibility button, MINDROID reads the screen you\'re on: its text and buttons, and a screenshot on Android 11 and later. It\'s processed on this phone, kept in memory only and never saved. Password fields are never read, and MINDROID can\'t tap or type with this permission.\n\nOn the next screen, choose “MINDROID screen reading”, switch it on and allow the accessibility button.</string>
+    <string name="screen_setup_confirm">Open settings</string>
+    <string name="models_vision_title">Screen reading</string>
+    <string name="models_vision_body">Lets this model see screenshots, not just the screen\'s text.</string>
+    <string name="models_vision_download">Add · %1$s</string>
+
+    <!-- Phase 6: acting on the screen -->
+    <string name="screen_act_disabled">I can do that once you switch on Settings → Act on screen in MINDROID. I\'ll still ask before every step.</string>
+    <string name="screen_act_cancelled">Okay, I didn\'t do it.</string>
+    <string name="screen_act_unnamed">the unnamed button</string>
+    <string name="screen_act_the_app">The app</string>
+    <string name="screen_act_tapped">Tapped “%1$s”. The screen changed.</string>
+    <string name="screen_act_tapped_no_change">Tapped “%1$s”, but nothing on the screen changed.</string>
+    <string name="screen_act_scrolled_down">Scrolled down.</string>
+    <string name="screen_act_scrolled_up">Scrolled up.</string>
+    <string name="screen_act_scroll_no_change">Tried to scroll, but the screen didn\'t move.</string>
+    <string name="screen_act_went_back">Went back.</string>
+    <string name="screen_act_went_home">Went to the home screen.</string>
+    <string name="screen_act_typed">Typed “%1$s” into “%2$s”.</string>
+    <string name="screen_act_typed_unconfirmed">I tried to type “%1$s” into “%2$s”, but the field doesn\'t show it.</string>
+    <string name="screen_act_gone">“%1$s” is no longer on the screen, so I didn\'t do anything.</string>
+    <string name="screen_act_wrong_app">%1$s wasn\'t on screen any more, so I didn\'t do anything.</string>
+    <string name="screen_act_not_allowed">I can\'t do that: I never type into password fields or act on MINDROID itself.</string>
+    <string name="screen_act_service_off">MINDROID screen reading is switched off, so I couldn\'t act. Turn it on in Android\'s Accessibility settings.</string>
+    <string name="screen_act_failed">Android didn\'t let me do that on this screen.</string>
+    <string name="screen_confirm_tap">Tap “%1$s” in %2$s?</string>
+    <string name="screen_confirm_type">Type “%1$s” into “%2$s”?</string>
+    <string name="screen_confirm_scroll_down">Scroll down in %1$s?</string>
+    <string name="screen_confirm_scroll_up">Scroll up in %1$s?</string>
+    <string name="screen_confirm_back">Go back in %1$s?</string>
+    <string name="screen_confirm_home">Go to the home screen?</string>
+    <string name="screen_confirm_note">MINDROID will step aside so the app is in front, do this one step, then check what changed.</string>
+    <string name="screen_confirm_do">Do it</string>
+    <string name="settings_act_on_screen">Act on screen</string>
+    <string name="settings_act_on_screen_body">Let MINDROID tap, type and scroll in other apps when you ask. Every step asks you first.</string>
+    <string name="act_setup_title">Let MINDROID act on your screen?</string>
+    <string name="act_setup_body">When you ask in a screen conversation (for example “tap Subscribe” or “type hello in the search box”), MINDROID can tap, type, scroll and go back for you.\n\n• It shows exactly what it will do and waits for you to tap “Do it”.\n• It only uses buttons and fields on the screen you asked about.\n• It never types into password fields.\n• You can switch this off at any time.</string>
+    <string name="act_setup_confirm">Allow</string>
+
+    <!-- Phase 7: multi-step tasks and the activity log -->
+    <string name="task_confirm_title">Run this task?</string>
+    <string name="task_confirm_note">MINDROID will step aside and work in your apps, up to 10 steps. It stops to ask before sending, paying, deleting or calling, and stops if a step changes nothing. Press Stop or the accessibility button to end it at any time.</string>
+    <string name="task_start">Start</string>
+    <string name="task_starting">Working on it…</string>
+    <string name="task_not_started">Okay, I didn\'t start it.</string>
+    <string name="task_step_title">This step needs your OK</string>
+    <string name="task_step_note">The task is paused. Continue lets MINDROID do this one step, then carry on.</string>
+    <string name="task_step_continue">Continue</string>
+    <string name="task_step_stop">Stop task</string>
+    <string name="task_finished">Done: %1$s</string>
+    <string name="task_stopped_user">Stopped: you ended the task.</string>
+    <string name="task_stopped_declined">Stopped before a step that needed your OK: %1$s</string>
+    <string name="task_stopped_limit">Stopped after 10 steps without finishing. Try a simpler request, or a larger model.</string>
+    <string name="task_stopped_no_progress">Stopped: the last two steps didn\'t change anything on screen.</string>
+    <string name="task_stopped_stuck">Stopped: I couldn\'t work out the next step from this screen.</string>
+    <string name="task_stopped_screen">Stopped: I couldn\'t read the screen. Check that MINDROID screen reading is on.</string>
+    <string name="task_stopped_model">Stopped: no language model is ready.</string>
+    <string name="task_stopped_failed">Stopped because a step didn\'t work.</string>
+    <string name="activity_clear">Clear activity</string>
+    <string name="activity_clear_title">Clear the activity log?</string>
+    <string name="activity_clear_body">This deletes the record of every command, screen action and task. Conversations are kept.</string>
+    <string name="activity_not_recording">Conversation history is off, so new activity isn\'t recorded.</string>
+    <string name="activity_kind_command">Command</string>
+    <string name="activity_kind_screen">Screen action</string>
+    <string name="activity_kind_task">Task</string>
+    <string name="activity_done">Done</string>
+    <string name="activity_not_done">Didn\'t finish</string>
+
+    <!-- Phase 8: floating assistant -->
+    <string name="floating_title">MINDROID</string>
+    <string name="floating_hint">Ask about this screen, or ask me to do something here.</string>
+    <string name="floating_looking_at">Looking at %1$s</string>
+    <string name="floating_quick_summary">Summarise this screen</string>
+    <string name="floating_reading">Reading the screen…</string>
+    <string name="floating_cant_read">I couldn\'t read this screen. Check that MINDROID screen reading is on.</string>
+    <string name="floating_placeholder">Ask about this screen…</string>
+    <string name="floating_new">New question</string>
+    <string name="floating_open_app">Open in MINDROID</string>
+    <string name="floating_close">Close</string>
+    <string name="cd_floating_orb">MINDROID assistant. Double-tap to open, drag to move.</string>
+    <string name="settings_floating_body">A MINDROID orb over your apps. Tap it to ask about the screen or get something done there.</string>
+    <string name="floating_needs_screen">Waiting for screen reading: switch on MINDROID screen reading in Accessibility settings.</string>
+    <string name="floating_setup_title">Show MINDROID over your apps?</string>
+    <string name="floating_setup_body">A small orb stays at the edge of your screen in every app. Tap it to ask about what you see, or to have MINDROID do something there.\n\n• It is drawn by MINDROID screen reading, so it needs no extra permission and disappears when screen reading is off.\n• It only reads the screen when you ask, and it\'s never in screenshots.\n• Actions and tasks still ask for your confirmation.\n• Drag it anywhere; switch it off here at any time.</string>
+    <string name="floating_setup_confirm">Show the orb</string>
+
+    <!-- Phase 9: speed test -->
+    <string name="speed_title">Speed test</string>
+    <string name="speed_body">Measures how fast your model runs on this phone, with memory and heat.</string>
+    <string name="speed_run">Run speed test</string>
+    <string name="speed_again">Run again</string>
+    <string name="speed_running">Testing… this takes up to a minute.</string>
+    <string name="speed_read">Reading</string>
+    <string name="speed_write">Writing</string>
+    <string name="speed_rate">%1$.1f tokens/s</string>
+    <string name="speed_memory">Memory</string>
+    <string name="speed_heat">Heat</string>
+    <string name="speed_battery">Battery %1$.1f °C</string>
+    <string name="speed_heat_unknown">Not reported</string>
+    <string name="speed_heat_normal">Normal</string>
+    <string name="speed_heat_light">Slightly warm</string>
+    <string name="speed_heat_moderate">Warm: slowing down</string>
+    <string name="speed_heat_high">Hot: throttled</string>
+    <string name="speed_failed">The test couldn\'t run. Check that a language model is installed and there is enough free memory.</string>
+
+    <plurals name="models_cores">
+        <item quantity="one">%1$d core</item>
+        <item quantity="other">%1$d cores</item>
+    </plurals>
+    <plurals name="speed_tokens">
+        <item quantity="one">%1$d token</item>
+        <item quantity="other">%1$d tokens</item>
+    </plurals>
+    <plurals name="speed_threads">
+        <item quantity="one">%1$d thread · context %2$d</item>
+        <item quantity="other">%1$d threads · context %2$d</item>
+    </plurals>
+
+    <!-- Phase 10: problem reports -->
+    <string name="problem_title">Problem report</string>
+    <string name="problem_none">No problems recorded</string>
+    <string name="problem_value">%1$s, %2$s · tap to copy</string>
+    <string name="problem_copied">Problem report copied</string>
+    <string name="problem_clear">Clear problem report</string>
+    <string name="problem_clear_body">Technical details only, kept on this phone. Nothing is sent anywhere.</string>
+</resources>

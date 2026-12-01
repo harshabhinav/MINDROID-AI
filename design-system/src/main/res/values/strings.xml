@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="orb_content_description">MINDROID assistant</string>
+    <string name="orb_state_idle">Idle</string>
+    <string name="orb_state_listening">Listening</string>
+    <string name="orb_state_thinking">Thinking</string>
+    <string name="orb_state_observing">Observing the screen</string>
+    <string name="orb_state_executing">Executing a task</string>
+    <string name="orb_state_completed">Task completed</string>
+    <string name="orb_state_error">Something went wrong</string>
+    <string name="orb_action_talk">Talk to MINDROID</string>
+    <string name="orb_action_controls">Open assistant controls</string>
+</resources>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="mindroid_obsidian">#FF090B0E</color>
+
+    <!-- Platform theme only: all styling lives in Compose. The obsidian window background
+         prevents a white flash at launch and doubles as the Android 12+ splash background. -->
+    <style name="Theme.Mindroid" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/mindroid_obsidian</item>
+    </style>
+</resources>

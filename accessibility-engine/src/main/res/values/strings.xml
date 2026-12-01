@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="a11y_service_label">MINDROID screen reading</string>
+    <string name="a11y_service_description">When you press the accessibility button, MINDROID reads the screen you are on (its text and controls, and a screenshot on Android 11 and later) so you can ask about it. If you also switch on \"Act on screen\" in MINDROID, it can tap, type and scroll for you, and asks you to confirm every step first. Everything is processed on this phone and nothing is saved. MINDROID never types into password fields.</string>
+</resources>

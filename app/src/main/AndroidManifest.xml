@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Each phase adds only the permission its feature needs, with an in-app explanation.
+     No accessibility or overlay permission is requested yet. -->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Used only to download models the user chooses on the Models screen. Conversations,
+         audio and transcripts never leave the phone. -->
+    <uses-permission android:name="android.permission.INTERNET" />
+    <!-- Offline speech recognition. Requested at runtime the first time the user taps the mic. -->
+    <uses-permission android:name="android.permission.RECORD_AUDIO" />
+
+    <!-- The phone's text-to-speech engine, for spoken replies (Android 11+). The agent's alarm
+         permission and app-launcher query are declared in :agent-engine's manifest. -->
+    <queries>
+        <intent>
+            <action android:name="android.intent.action.TTS_SERVICE" />
+        </intent>
+    </queries>
+
+    <application
+        android:name=".MindroidApplication"
+        android:allowBackup="false"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="false"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.Mindroid"
+        tools:targetApi="31">
+
+        <activity
+            android:name=".MainActivity"
+            android:exported="true"
+            android:windowSoftInputMode="adjustResize">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+    </application>
+</manifest>

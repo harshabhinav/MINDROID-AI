@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="agent_opened_app">Opened %1$s.</string>
+    <string name="agent_app_not_found">I couldn\'t find an app called “%1$s” on this phone.</string>
+    <string name="agent_opened_camera">Opened the camera.</string>
+    <string name="agent_flashlight_on">Flashlight on.</string>
+    <string name="agent_flashlight_off">Flashlight off.</string>
+    <string name="agent_no_flashlight">This phone has no flashlight I can control.</string>
+    <string name="agent_flashlight_busy">The flashlight is in use by another app.</string>
+    <string name="agent_alarm_set">Alarm set for %1$s.</string>
+    <string name="agent_timer_set">Timer started for %1$s.</string>
+    <string name="agent_timer_zero">A timer needs a length.</string>
+    <string name="agent_duration_minutes">%1$d min</string>
+    <string name="agent_duration_seconds">%1$d s</string>
+    <string name="agent_settings_opened">Opened %1$s.</string>
+    <string name="agent_page_wifi">Wi-Fi settings</string>
+    <string name="agent_page_bluetooth">Bluetooth settings</string>
+    <string name="agent_page_display">display settings</string>
+    <string name="agent_page_sound">sound settings</string>
+    <string name="agent_page_battery">battery settings</string>
+    <string name="agent_page_location">location settings</string>
+    <string name="agent_page_apps">app settings</string>
+    <string name="agent_page_main">Settings</string>
+    <string name="agent_searching">Searching the web for “%1$s” in your browser.</string>
+    <string name="agent_dialer">Opened the dialer with %1$s. Press call when you\'re ready.</string>
+    <string name="agent_volume_set">Media volume set to %1$d%%.</string>
+    <string name="agent_volume_blocked">Do Not Disturb is blocking volume changes.</string>
+    <string name="agent_no_app_for">No app on this phone can do that.</string>
+</resources>

@@ -1,0 +1,28 @@
+# Gradle / Kotlin
+.gradle/
+.kotlin/
+build/
+
+# Android Studio / IntelliJ
+.idea/
+*.iml
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Machine-specific
+local.properties
+
+# Build outputs
+*.apk
+*.aab
+
+# On-device model weights are never committed
+*.gguf
+*.onnx
+*.tflite
+
+# Release signing: never committed (the key and its passwords live outside the project)
+*.jks
+*.keystore
+keystore.properties
