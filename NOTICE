@@ -1,0 +1,18 @@
+MINDROID AI
+Copyright 2026 The MINDROID AI authors
+
+Licensed under the Apache License, Version 2.0 (see LICENSE).
+
+This product includes software developed by third parties:
+
+- llama.cpp and ggml (https://github.com/ggml-org/llama.cpp), MIT License,
+  Copyright (c) 2023-2026 The ggml authors. Vendored in llm-engine/src/main/cpp/llama.cpp,
+  with its licence in llm-engine/src/main/cpp/llama.cpp/LICENSE and its bundled
+  dependencies' licences in llm-engine/src/main/cpp/llama.cpp/licenses and vendor/.
+- Vosk speech recognition (https://alphacephei.com/vosk), Apache License 2.0.
+- Sora and Manrope typefaces, SIL Open Font License 1.1
+  (licence texts in design-system/src/main/assets/licenses).
+
+Models downloaded by the app at the user's request are not part of this repository:
+- Qwen3.5 language and vision models (Qwen; GGUF builds by Unsloth and ggml-org), Apache License 2.0.
+- Vosk speech models (Alpha Cephei), Apache License 2.0.

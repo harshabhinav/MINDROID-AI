@@ -77,11 +77,13 @@ llama.cpp (b12870) is vendored in `llm-engine/src/main/cpp/llama.cpp`, with only
 
 More: [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) · [docs/USER_GUIDE.md](docs/USER_GUIDE.md) · [docs/SECURITY.md](docs/SECURITY.md) · [docs/TEST_PLAN.md](docs/TEST_PLAN.md)
 
-## Licences
-- **MINDROID code:** © its authors.
+## Licence
+MINDROID AI is licensed under the **Apache License 2.0**. See [LICENSE](LICENSE) and [NOTICE](NOTICE).
+
+Third-party parts keep their own licences:
 - **llama.cpp:** MIT.
 - **Vosk:** Apache 2.0.
-- **Qwen3.5 models:** Apache 2.0.
+- **Qwen3.5 models**, downloaded at your request: Apache 2.0.
 - **Sora and Manrope fonts:** SIL OFL 1.1.
 
-The licence texts ship inside the app.
+The licence texts also ship inside the app.
